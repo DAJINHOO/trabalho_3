@@ -78,13 +78,14 @@ Desenvolver uma aplicação front-end utilizando JavaScript puro, integrando uma
 
 trabalho3/
 ├── index.html
-├── css/
+├── styles/
 │ └── style.css
 ├── js/
 │ ├── main.js # Lógica principal da aplicação
 │ ├── api.js # Funções de requisição à API OMDb
 │ ├── storage.js # Gerenciamento de LocalStorage (favoritos)
-├── images/
+│ ├── config.js # Gerenciamento de links e chave api
+│ ├── config.js # Gerenciamento de questões dos favoritos
 └── README.md
 
 
@@ -94,7 +95,7 @@ trabalho3/
 
 1. Clone este repositório:
 ```bash
-git clone 
+git clone https://github.com/DAJINHOO/trabalho_3.git
 Abra o projeto no VS Code
 Utilize a extensão Live Server para rodar o index.html
 Ou abra diretamente no navegador
