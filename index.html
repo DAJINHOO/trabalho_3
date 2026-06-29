@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Me_Diga_Oque_Assistir_Porfavor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="bg-green-800 text-white">
+
+        <nav class="container mx-auto flex items-center justify-between px-6 py-4">
+
+            <h1 class="text-2xl font-bold text-green-400">
+                Me_Diga_Oque_Assistir_Porfavor
+            </h1>
+
+            <ul class="hidden md:flex gap-8">
+                <li><a href="index.html" class="hover:text-green-400 transition">Início</a></li>
+                <li><a href="favoritos.html" class="hover:text-green-400 transition">Favoritos</a></li>
+                <li><a href="#" class="hover:text-green-400 transition">Sobre</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="relative h-screen">
+
+        <img
+            src="https://i.pinimg.com/736x/f1/92/fc/f192fc0208e9d0c0841ac005e863ae62.jpg"
+            alt="Filmes"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <div class="absolute inset-0 bg-black/70 text-white">
+
+            <div class="relative z-10 h-full flex items-center justify-center text-center px-6">
+
+                <div>
+
+                    <h2 class="text-5xl md:text-7xl font-extrabold mb-6">
+                        Seu entretenimento,
+                        <span class="text-green-500">sem limites</span>
+                    </h2>
+
+                    <p class="text-gray-300 text-lg max-w-2xl mx-auto">
+                        Descubra milhões de filmes ruins para assistir sozinho ou de casal sacaninha.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PESQUISA ================= -->
+
+    <section class="bg-gray-800 py-10">
+
+        <div class="container mx-auto px-6">
+
+            <div class="flex flex-col md:flex-row gap-4">
+
+                <input
+                    id="pesquisa"
+                    type="text"
+                    placeholder="Digite um filme..."
+                    class="flex-1 p-3 rounded-lg text-black">
+
+                <button
+                    
+                    id="buscar"
+                    class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-lg text-white">
+
+                    Buscar
+
+                </button>
+
+            </div>
+
+            <!-- Filtro -->
+
+            <div class="mt-6">
+
+                <select
+                    id="generos"
+                    class="p-3 rounded-lg text-black">
+
+                    <option value="">Todos os gêneros</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= LOADING ================= -->
+
+    <section class="container mx-auto px-6 py-6">
+
+        <div
+            id="loading"
+            class="hidden text-center text-white text-2xl">
+
+            Carregando...
+
+        </div>
+
+    </section>
+
+    <!-- ================= LISTA DOS FILMES ================= -->
+
+    <section class="container mx-auto px-6 py-10">
+
+        <div
+            id="listaFilmes"
+            class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+        </div>
+
+    </section>
+
+    <!-- ================= PAGINAÇÃO ================= -->
+
+    <section class="py-8">
+
+        <div class="flex justify-center items-center gap-6">
+
+            <button
+                id="anterior"
+                class="bg-green-700 hover:bg-green-800 text-white px-5 py-2 rounded-lg">
+
+                Anterior
+
+            </button>
+
+            <span
+                id="paginaInfo"
+                class="text-white text-lg">
+
+                Página 1
+
+            </span>
+            <button
+                id="proximo"
+                class="bg-green-700 hover:bg-green-800 text-white px-5 py-2 rounded-lg">
+
+                Próximo
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MODAL ================= -->
+
+    <div
+        id="modal"
+        class="hidden fixed inset-0 bg-black/80 flex items-center justify-center">
+
+        <div class="bg-white rounded-lg w-11/12 md:w-3/4 p-6 relative">
+
+            <button
+                id="fechar"
+                lass="absolute top-4 right-5 text-3xl font-bold hover:text-red-500">
+
+
+            </button>
+
+            <div id="conteudoModal">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="scripts/config.js"></script>
+    <script src="scripts/api.js"></script>
+    <script src="scripts/storage.js"></script>
+    <script src="scripts/main.js"></script>
+
+</body>
+
+</html>

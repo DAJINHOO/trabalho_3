@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Me_Diga_Oque_Assistir_Porfavor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="bg-green-800 text-white">
+
+        <nav class="container mx-auto flex items-center justify-between px-6 py-4">
+
+            <h1 class="text-2xl font-bold text-green-400">
+                Me_Diga_Oque_Assistir_Porfavor
+            </h1>
+
+            <ul class="hidden md:flex gap-8">
+                <li><a href="index.html" class="hover:text-green-400 transition">Início</a></li>
+                <li><a href="favoritos.html" class="hover:text-green-400 transition">Favoritos</a></li>
+                <li><a href="#" class="hover:text-green-400 transition">Sobre</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+ <!-- ================= favoritos ================= -->
+<section class="container mx-auto py-10 px-6">
+
+    <h2 class="text-4xl font-bold text-white mb-8">
+
+        ⭐ Meus Favoritos
+
+    </h2>
+
+    <div
+        id="listaFavoritos"
+        class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+    </div>
+
+    <!-- ================= LISTA DOS FILMES ================= -->
+
+    <section class="container mx-auto px-6 py-10">
+
+        <div
+            id="listaFilmes"
+            class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+        </div>
+
+    </section>
+
+    <!-- ================= PAGINAÇÃO ================= -->
+
+    <!-- <section class="py-8">
+
+        <div class="flex justify-center items-center gap-6">
+
+            <button
+                id="anterior"
+                class="bg-green-700 hover:bg-green-800 text-white px-5 py-2 rounded-lg">
+
+                Anterior
+
+            </button>
+
+            <span
+                id="paginaAtual"
+                class="text-white text-lg">
+
+                Página 1
+
+            </span>
+
+            <button
+                id="proximo"
+                class="bg-green-700 hover:bg-green-800 text-white px-5 py-2 rounded-lg">
+
+                Próximo
+
+            </button>
+
+        </div>
+
+    </section> -->
+
+    <!-- ================= MODAL ================= -->
+<div
+    id="modal"
+    class="hidden fixed inset-0 bg-black/80">
+
+    <div
+        class="bg-white w-11/12 md:w-3/4 mx-auto mt-20 rounded-lg p-6">
+
+        <button id="fechar">
+            X
+        </button>
+
+        <div id="conteudoModal">
+
+        </div>
+
+    </div>
+
+</div>
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="scripts/config.js"></script>
+    <script src="scripts/api.js"></script>
+    <script src="scripts/storage.js"></script>
+    <script src="scripts/favoritos.js"></script>
+    <script src="scripts/main.js"></script>
+
+
+</body>
+
+</html>
